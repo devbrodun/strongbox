@@ -2,6 +2,8 @@
 import secrets
 import sys
 
+import utils.transport
+import utils.session
 POLY = 0x11B
 
 def gf_add(a, b):
